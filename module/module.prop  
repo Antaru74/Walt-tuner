@@ -1,0 +1,6 @@
+id=walt_tuner
+name=WALT Dynamic Performance Tuner
+version=v1.0
+versionCode=1
+author=DrakeOleng
+description=Dynamic WALT tuner: smooth UI & gaming, suhu terkontrol (peridot/SM8635).
